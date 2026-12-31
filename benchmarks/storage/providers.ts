@@ -379,6 +379,41 @@ export const storageProviders: StorageProviderConfig[] = [
       }),
     },
   },
+  {
+    // Local entry (not upstream): Phron Object Storage, S3-compatible, path-style.
+    name: 'phron',
+    requiredEnvVars: ['PHRON_S3_ENDPOINT', 'PHRON_S3_REGION', 'PHRON_S3_ACCESS_KEY_ID', 'PHRON_S3_SECRET_ACCESS_KEY', 'PHRON_S3_BUCKET'],
+    bucket: process.env.PHRON_S3_BUCKET!,
+    createStorage: () => new Storage({
+      adapter: s3({
+        bucket: process.env.PHRON_S3_BUCKET!,
+        region: process.env.PHRON_S3_REGION!,
+        endpoint: process.env.PHRON_S3_ENDPOINT!,
+        forcePathStyle: true,
+        credentials: {
+          accessKeyId: process.env.PHRON_S3_ACCESS_KEY_ID!,
+          secretAccessKey: process.env.PHRON_S3_SECRET_ACCESS_KEY!,
+        },
+      }),
+    }),
+    fileSizes: [1 * 1024 * 1024, 4 * 1024 * 1024, 10 * 1024 * 1024, 16 * 1024 * 1024],
+    snapshotFork: {
+      requiredEnvVars: ['PHRON_S3_ENDPOINT', 'PHRON_S3_REGION', 'PHRON_S3_ACCESS_KEY_ID', 'PHRON_S3_SECRET_ACCESS_KEY', 'PHRON_S3_BUCKET'],
+      bucket: process.env.PHRON_S3_BUCKET!,
+      createStorage: () => new Storage({
+        adapter: s3({
+          bucket: process.env.PHRON_S3_BUCKET!,
+          region: process.env.PHRON_S3_REGION!,
+          endpoint: process.env.PHRON_S3_ENDPOINT!,
+          forcePathStyle: true,
+          credentials: {
+            accessKeyId: process.env.PHRON_S3_ACCESS_KEY_ID!,
+            secretAccessKey: process.env.PHRON_S3_SECRET_ACCESS_KEY!,
+          },
+        }),
+      }),
+    },
+  },
   //
   // add providers above
 ];

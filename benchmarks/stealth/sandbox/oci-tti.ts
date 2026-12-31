@@ -190,6 +190,7 @@ export const OCI_PARTICIPANTS: Record<string, OciParticipantSpec> = {
   },
 
   // --- 'template': create() takes a materialized artifact ---
+  phron: { mechanism: 'template', resolve: () => ({ sandboxOptions: { templateId: 'bench-csdk-ubuntu2404', timeout: 600_000 }, imageRef: 'ubuntu:24.04' }) },
   // blaxel cannot boot a library image; the materializer builds it into a
   // workspace image with Blaxel's sandbox API as entrypoint.
   blaxel: { mechanism: 'template', resolve: artifact('blaxel', (ref) => ({ image: ref })) },

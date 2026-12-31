@@ -182,6 +182,8 @@ export const PROVIDER_SIZE_OPTIONS: Record<string, Partial<Record<MarketSize, Re
   // Agent37 sizes per create: 2/4, 4/8, 4/16, 4/32 only (4 vCPU ceiling, more
   // is silently capped). No 1 vCPU / 2 GiB or 8 vCPU / 16 GiB shape.
   agent37: { small: null, medium: { sizeClass: 'md' }, large: { sizeClass: 'lg' }, xlarge: null },
+  // Local: Phron sizes at the template; small is the ready code template (1/2).
+  phron: { small: { templateId: 'code' }, medium: { templateId: 'bench-csdk-node22-2x4' }, large: { templateId: 'bench-csdk-node22-4x8' }, xlarge: { templateId: 'bench-csdk-node22-8x16' } },
   // E2B fixes CPU/RAM per template; sizeClass boots the per-size team template
   // built by the computesdk Provider Setup job. templateId: undefined drops the
   // base 'csdk-node22-8cpu-16gb' default, which would conflict. xlarge keeps that base.

@@ -189,6 +189,12 @@ export const providers: ProviderConfig[] = [
     sandboxOptions: daytonaSandboxOptions(),
   },
   {
+    name: 'phron',
+    requiredEnvVars: ['PHRON_API_KEY'],
+    createCompute: () => e2b({ apiKey: process.env.PHRON_API_KEY!, domain: 'phronsandbox.com' }),
+    sandboxOptions: { templateId: process.env.PHRON_TEMPLATE ?? 'code', timeout: 600_000 },
+  },
+  {
     name: 'e2b',
     requiredEnvVars: ['E2B_API_KEY'],
     createCompute: () => e2b({ apiKey: process.env.E2B_API_KEY! }),

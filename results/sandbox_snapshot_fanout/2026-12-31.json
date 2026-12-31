@@ -1,0 +1,225 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T04:17:51.282Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "mode": "snapshot-fanout",
+    "unit": "ms",
+    "higherIsBetter": false,
+    "fanoutCount": 5
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "suite": "snapshot-fanout",
+      "mode": "snapshot-fanout",
+      "iterations": [
+        {
+          "ok": false,
+          "suite": "snapshot-fanout",
+          "reason": "error",
+          "error": "Failed to create E2B snapshot: 501: Phron does not support snapshots. Fork a Sandbox to copy its memory, processes and files.",
+          "meta": {
+            "createMs": 747.695999,
+            "populateMs": 1287.2806539999997,
+            "destroyMs": 388.38263500000085,
+            "markerDirSource": "workdir",
+            "snapshotReadyMs": null,
+            "sourceIntact": null,
+            "snapshotFreezeMs": null,
+            "snapshotScope": "rootfs",
+            "snapshotPath": null,
+            "snapshotKeepsMemory": true,
+            "snapshotDestroysSource": false,
+            "snapshotSource": "kept",
+            "snapshotExcludes": null,
+            "snapshotFork": null,
+            "snapshotReadiness": null,
+            "snapshotCreateMs": 0,
+            "downMs": 0,
+            "fanoutCount": 5,
+            "launchedCount": 0,
+            "restoreMinMs": 0,
+            "restoreMedianMs": 0,
+            "restoreMaxMs": 0,
+            "fanoutWallClockMs": 0,
+            "verifiedCount": 0,
+            "fanoutSuccessRate": 0,
+            "snapshotSupported": true,
+            "snapshotIsBoxIdentity": false,
+            "verifyPassed": false,
+            "wallClockMs": 4238.174827000001,
+            "snapshotError": "Failed to create E2B snapshot: 501: Phron does not support snapshots. Fork a Sandbox to copy its memory, processes and files.",
+            "replicateMs": [
+              4238.174827000001
+            ]
+          }
+        },
+        {
+          "ok": false,
+          "suite": "snapshot-fanout",
+          "reason": "error",
+          "error": "Failed to create E2B snapshot: 501: Phron does not support snapshots. Fork a Sandbox to copy its memory, processes and files.",
+          "meta": {
+            "createMs": 425.70064099999945,
+            "populateMs": 1348.8784080000005,
+            "destroyMs": 403.1045869999998,
+            "markerDirSource": "workdir",
+            "snapshotReadyMs": null,
+            "sourceIntact": null,
+            "snapshotFreezeMs": null,
+            "snapshotScope": "rootfs",
+            "snapshotPath": null,
+            "snapshotKeepsMemory": true,
+            "snapshotDestroysSource": false,
+            "snapshotSource": "kept",
+            "snapshotExcludes": null,
+            "snapshotFork": null,
+            "snapshotReadiness": null,
+            "snapshotCreateMs": 0,
+            "downMs": 0,
+            "fanoutCount": 5,
+            "launchedCount": 0,
+            "restoreMinMs": 0,
+            "restoreMedianMs": 0,
+            "restoreMaxMs": 0,
+            "fanoutWallClockMs": 0,
+            "verifiedCount": 0,
+            "fanoutSuccessRate": 0,
+            "snapshotSupported": true,
+            "snapshotIsBoxIdentity": false,
+            "verifyPassed": false,
+            "wallClockMs": 3700.023295000001,
+            "snapshotError": "Failed to create E2B snapshot: 501: Phron does not support snapshots. Fork a Sandbox to copy its memory, processes and files.",
+            "replicateMs": [
+              3700.023295000001
+            ]
+          }
+        },
+        {
+          "ok": false,
+          "suite": "snapshot-fanout",
+          "reason": "error",
+          "error": "Failed to create E2B snapshot: 501: Phron does not support snapshots. Fork a Sandbox to copy its memory, processes and files.",
+          "meta": {
+            "createMs": 375.9694279999985,
+            "populateMs": 1276.144424,
+            "destroyMs": 755.2858820000001,
+            "markerDirSource": "workdir",
+            "snapshotReadyMs": null,
+            "sourceIntact": null,
+            "snapshotFreezeMs": null,
+            "snapshotScope": "rootfs",
+            "snapshotPath": null,
+            "snapshotKeepsMemory": true,
+            "snapshotDestroysSource": false,
+            "snapshotSource": "kept",
+            "snapshotExcludes": null,
+            "snapshotFork": null,
+            "snapshotReadiness": null,
+            "snapshotCreateMs": 0,
+            "downMs": 0,
+            "fanoutCount": 5,
+            "launchedCount": 0,
+            "restoreMinMs": 0,
+            "restoreMedianMs": 0,
+            "restoreMaxMs": 0,
+            "fanoutWallClockMs": 0,
+            "verifiedCount": 0,
+            "fanoutSuccessRate": 0,
+            "snapshotSupported": true,
+            "snapshotIsBoxIdentity": false,
+            "verifyPassed": false,
+            "wallClockMs": 4129.523198999999,
+            "snapshotError": "Failed to create E2B snapshot: 501: Phron does not support snapshots. Fork a Sandbox to copy its memory, processes and files.",
+            "replicateMs": [
+              4129.523198999999
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "createMs": {
+          "median": 0
+        },
+        "snapshotCreateMs": {
+          "median": 0
+        },
+        "restoreMaxMs": {
+          "median": 0
+        },
+        "fanoutWallClockMs": {
+          "median": 0
+        },
+        "downMs": {
+          "median": 0
+        },
+        "populateMs": {
+          "median": 0
+        },
+        "destroyMs": {
+          "median": 0
+        },
+        "totalMs": {
+          "median": 0,
+          "p95": 0,
+          "p99": 0,
+          "min": 0,
+          "max": 0
+        }
+      },
+      "wallClockMs": 12067.72,
+      "replicateMs": [
+        4238.17,
+        3700.02,
+        4129.52
+      ],
+      "compositeScore": 0,
+      "successRate": 0,
+      "n": 0,
+      "scoreBeforeReliability": 0,
+      "tier": "fail",
+      "snapshotSupported": false,
+      "snapshotIsBoxIdentity": false,
+      "meta": {
+        "createMs": 375.9694279999985,
+        "populateMs": 1276.144424,
+        "destroyMs": 755.2858820000001,
+        "markerDirSource": "workdir",
+        "snapshotReadyMs": null,
+        "sourceIntact": null,
+        "snapshotFreezeMs": null,
+        "snapshotScope": "rootfs",
+        "snapshotPath": null,
+        "snapshotKeepsMemory": true,
+        "snapshotDestroysSource": false,
+        "snapshotSource": "kept",
+        "snapshotExcludes": null,
+        "snapshotFork": null,
+        "snapshotReadiness": null,
+        "snapshotCreateMs": 0,
+        "downMs": 0,
+        "fanoutCount": 5,
+        "launchedCount": 0,
+        "restoreMinMs": 0,
+        "restoreMedianMs": 0,
+        "restoreMaxMs": 0,
+        "fanoutWallClockMs": 0,
+        "verifiedCount": 0,
+        "fanoutSuccessRate": 0,
+        "snapshotSupported": true,
+        "snapshotIsBoxIdentity": false,
+        "verifyPassed": false,
+        "wallClockMs": 4129.523198999999,
+        "snapshotError": "Failed to create E2B snapshot: 501: Phron does not support snapshots. Fork a Sandbox to copy its memory, processes and files.",
+        "replicateMs": [
+          4129.523198999999
+        ]
+      }
+    }
+  ]
+}

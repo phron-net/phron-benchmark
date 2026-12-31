@@ -1,0 +1,137 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T04:35:51.607Z",
+  "results": [
+    {
+      "provider": "phron",
+      "iterations": [
+        {
+          "burstCount": 5,
+          "idleMs": 60000,
+          "destroyMs": 937.9020220000093,
+          "createdCount": 5,
+          "readyCount": 5,
+          "ttiMinMs": 1354.2789459999995,
+          "ttiMedianMs": 1498.6195420000004,
+          "ttiP95Ms": 1612.247386,
+          "ttiP99Ms": 1612.247386,
+          "ttiMaxMs": 1612.247386,
+          "burstCreateWallClockMs": 1617.031543,
+          "idleWaitMs": 60008.426805999996,
+          "aliveCount": 5,
+          "alivePct": 100,
+          "allAlive": true,
+          "livenessMs": 483.0448630000028,
+          "wallClockMs": 63046.900599,
+          "errors": [],
+          "replicateMs": [
+            63046.900599
+          ],
+          "status": "success"
+        },
+        {
+          "burstCount": 5,
+          "idleMs": 60000,
+          "destroyMs": 1141.508852999992,
+          "createdCount": 5,
+          "readyCount": 5,
+          "ttiMinMs": 852.0541740000044,
+          "ttiMedianMs": 988.5169210000022,
+          "ttiP95Ms": 1220.2158819999895,
+          "ttiP99Ms": 1220.2158819999895,
+          "ttiMaxMs": 1220.2158819999895,
+          "burstCreateWallClockMs": 1221.2850990000006,
+          "idleWaitMs": 60004.97394899999,
+          "aliveCount": 5,
+          "alivePct": 100,
+          "allAlive": true,
+          "livenessMs": 497.3586360000045,
+          "wallClockMs": 62865.196954000014,
+          "errors": [],
+          "replicateMs": [
+            62865.196954000014
+          ],
+          "status": "success"
+        },
+        {
+          "burstCount": 5,
+          "idleMs": 60000,
+          "destroyMs": 1212.1886590000067,
+          "createdCount": 5,
+          "readyCount": 5,
+          "ttiMinMs": 983.8589089999878,
+          "ttiMedianMs": 1115.4563009999838,
+          "ttiP95Ms": 1210.8528800000204,
+          "ttiP99Ms": 1210.8528800000204,
+          "ttiMaxMs": 1210.8528800000204,
+          "burstCreateWallClockMs": 1211.4943369999964,
+          "idleWaitMs": 60001.20801899998,
+          "aliveCount": 5,
+          "alivePct": 100,
+          "allAlive": true,
+          "livenessMs": 714.9843969999929,
+          "wallClockMs": 63139.96254799998,
+          "errors": [],
+          "replicateMs": [
+            63139.96254799998
+          ],
+          "status": "success"
+        }
+      ],
+      "summary": {
+        "ttiMinMs": {
+          "median": 983.8589089999878,
+          "p95": 1354.2789459999995,
+          "p99": 1354.2789459999995
+        },
+        "ttiMedianMs": {
+          "median": 1115.4563009999838,
+          "p95": 1498.6195420000004,
+          "p99": 1498.6195420000004
+        },
+        "ttiMaxMs": {
+          "median": 1220.2158819999895,
+          "p95": 1612.247386,
+          "p99": 1612.247386
+        },
+        "burstCreateWallClockMs": {
+          "median": 1221.2850990000006,
+          "p95": 1617.031543,
+          "p99": 1617.031543
+        },
+        "idleWaitMs": {
+          "median": 60004.97394899999,
+          "p95": 60008.426805999996,
+          "p99": 60008.426805999996
+        },
+        "aliveCount": {
+          "median": 5,
+          "p95": 5,
+          "p99": 5
+        },
+        "alivePct": {
+          "median": 100,
+          "p95": 100,
+          "p99": 100
+        },
+        "livenessMs": {
+          "median": 497.3586360000045,
+          "p95": 714.9843969999929,
+          "p99": 714.9843969999929
+        },
+        "destroyMs": {
+          "median": 1141.508852999992,
+          "p95": 1212.1886590000067,
+          "p99": 1212.1886590000067
+        },
+        "wallClockMs": {
+          "median": 63046.900599,
+          "p95": 63139.96254799998,
+          "p99": 63139.96254799998
+        }
+      },
+      "compositeScore": 97.60269379695714,
+      "successRate": 1
+    }
+  ]
+}

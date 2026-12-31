@@ -1,0 +1,218 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T04:07:46.016Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "mode": "sandbox-fs-api",
+    "ceiling": 120000,
+    "unit": "ms",
+    "timeoutMs": 300000,
+    "sizeSweepBytes": [
+      40960,
+      1048576,
+      16777216,
+      67108864,
+      134217728
+    ]
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "suite": "sandbox-fs-api",
+      "mode": "sandbox-fs-api",
+      "iterations": [
+        {
+          "ok": true,
+          "suite": "sandbox-fs-api",
+          "metric": {
+            "value": 1216.4090619999997,
+            "unit": "ms",
+            "higherIsBetter": false
+          },
+          "meta": {
+            "taskIndex": 0,
+            "file_size": "40k",
+            "fileSizeBytes": 40960,
+            "createMs": 700.0651990000001,
+            "sandboxId": "redacted-id",
+            "writeMs": 414.40555700000004,
+            "readMs": 408.52343199999996,
+            "deleteMs": 393.4800729999997,
+            "rtMs": 1216.4090619999997,
+            "sizeScore": 1.6441837392362344,
+            "repsCompleted": 1,
+            "verified": true,
+            "completedSizes": 1,
+            "sweepCompletion": 20,
+            "rankScore": 20,
+            "sweepTargetMs": 7019,
+            "performanceRankScoreV2": 20,
+            "wallClockMs": 3236.2138159999995,
+            "provider": "phron",
+            "baseDir": "bench/fs-phron",
+            "sizes": "40k,1m,16m,64m,128m",
+            "replicateMs": [
+              3236.2138159999995
+            ],
+            "taskStatus": "success"
+          }
+        },
+        {
+          "ok": true,
+          "suite": "sandbox-fs-api",
+          "metric": {
+            "value": 1176.7812690000064,
+            "unit": "ms",
+            "higherIsBetter": false
+          },
+          "meta": {
+            "taskIndex": 5,
+            "file_size": "40k",
+            "fileSizeBytes": 40960,
+            "createMs": 606.1706290000002,
+            "sandboxId": "redacted-id",
+            "writeMs": 403.98193000000174,
+            "readMs": 389.2796120000057,
+            "deleteMs": 383.51972699999897,
+            "rtMs": 1176.7812690000064,
+            "sizeScore": 1.6995511848174982,
+            "repsCompleted": 1,
+            "verified": true,
+            "completedSizes": 4,
+            "sweepCompletion": 80,
+            "rankScore": 80,
+            "sweepTargetMs": 7019,
+            "performanceRankScoreV2": 80,
+            "wallClockMs": 3147.718090000002,
+            "provider": "phron",
+            "baseDir": "bench/fs-phron",
+            "sizes": "40k,1m,16m,64m,128m",
+            "replicateMs": [
+              3147.718090000002
+            ],
+            "taskStatus": "success"
+          }
+        }
+      ],
+      "summary": {
+        "size40kWriteMs": {
+          "median": 409.19,
+          "p95": 414.41,
+          "p99": 414.41,
+          "min": 403.98,
+          "max": 414.41,
+          "avg": 409.19
+        },
+        "size40kReadMs": {
+          "median": 398.9,
+          "p95": 408.52,
+          "p99": 408.52,
+          "min": 389.28,
+          "max": 408.52,
+          "avg": 398.9
+        },
+        "size40kDeleteMs": {
+          "median": 1196.6,
+          "p95": 1216.41,
+          "p99": 1216.41,
+          "min": 1176.78,
+          "max": 1216.41,
+          "avg": 1196.6
+        },
+        "size40kMs": {
+          "median": 1196.6,
+          "p95": 1216.41,
+          "p99": 1216.41,
+          "min": 1176.78,
+          "max": 1216.41,
+          "avg": 1196.6
+        },
+        "size1mWriteMs": {
+          "median": 0
+        },
+        "size1mReadMs": {
+          "median": 0
+        },
+        "size1mDeleteMs": {
+          "median": 1196.6,
+          "p95": 1216.41,
+          "p99": 1216.41,
+          "min": 1176.78,
+          "max": 1216.41,
+          "avg": 1196.6
+        },
+        "size1mMs": {
+          "median": 0
+        },
+        "size16mWriteMs": {
+          "median": 0
+        },
+        "size16mReadMs": {
+          "median": 0
+        },
+        "size16mDeleteMs": {
+          "median": 1196.6,
+          "p95": 1216.41,
+          "p99": 1216.41,
+          "min": 1176.78,
+          "max": 1216.41,
+          "avg": 1196.6
+        },
+        "size16mMs": {
+          "median": 0
+        },
+        "size64mWriteMs": {
+          "median": 0
+        },
+        "size64mReadMs": {
+          "median": 0
+        },
+        "size64mDeleteMs": {
+          "median": 1196.6,
+          "p95": 1216.41,
+          "p99": 1216.41,
+          "min": 1176.78,
+          "max": 1216.41,
+          "avg": 1196.6
+        },
+        "size64mMs": {
+          "median": 0
+        },
+        "size128mWriteMs": {
+          "median": 0
+        },
+        "size128mReadMs": {
+          "median": 0
+        },
+        "size128mDeleteMs": {
+          "median": 1196.6,
+          "p95": 1216.41,
+          "p99": 1216.41,
+          "min": 1176.78,
+          "max": 1216.41,
+          "avg": 1196.6
+        },
+        "size128mMs": {
+          "median": 0
+        }
+      },
+      "wallClockMs": 6383.93,
+      "replicateMs": [
+        3236.21,
+        3147.72
+      ],
+      "compositeScore": 40,
+      "successRate": 1,
+      "n": 2,
+      "scoreBeforeReliability": 40,
+      "meta": {
+        "maxFileBytes": 40960,
+        "breakReason": "ok"
+      }
+    }
+  ]
+}

@@ -11,3 +11,4 @@ results/
 artifacts/
 .env.*
 *.log
+logs/

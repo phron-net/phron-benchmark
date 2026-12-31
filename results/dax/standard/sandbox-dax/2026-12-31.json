@@ -1,0 +1,130 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T06:29:08.103Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "mode": "sandbox-dax",
+    "timeoutMs": 600000,
+    "scriptSource": "local",
+    "scriptPath": "benchmarks/scripts/dax-benchmark.sh"
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "mode": "sandbox-dax",
+      "iterations": [
+        {
+          "totalMs": 99639,
+          "phasesCompleted": 7,
+          "phasesTotal": 7,
+          "prepareMs": 3649,
+          "cacheClearMs": 19,
+          "bunDownloadMs": 870,
+          "bunUnpackMs": 763,
+          "cloneMs": 4816,
+          "installMs": 38605,
+          "typecheckMs": 43221,
+          "diskAfterClone": 0,
+          "diskAfterInstall": 0,
+          "diskAfterTypecheck": 0,
+          "commit": "08fb47373509ba64b13441061314eeacf4264f51",
+          "bunVersion": "1.3.14",
+          "nodeVersion": "v22.24.0",
+          "architecture": "x86_64",
+          "kernel": "Linux 4.19.0-gvisor",
+          "usableCpus": "8",
+          "cpuModel": "unknown",
+          "memoryKib": "16777216"
+        },
+        {
+          "totalMs": 82531,
+          "phasesCompleted": 7,
+          "phasesTotal": 7,
+          "prepareMs": 3728,
+          "cacheClearMs": 20,
+          "bunDownloadMs": 850,
+          "bunUnpackMs": 749,
+          "cloneMs": 4578,
+          "installMs": 23742,
+          "typecheckMs": 41218,
+          "diskAfterClone": 0,
+          "diskAfterInstall": 0,
+          "diskAfterTypecheck": 0,
+          "commit": "08fb47373509ba64b13441061314eeacf4264f51",
+          "bunVersion": "1.3.14",
+          "nodeVersion": "v22.24.0",
+          "architecture": "x86_64",
+          "kernel": "Linux 4.19.0-gvisor",
+          "usableCpus": "8",
+          "cpuModel": "unknown",
+          "memoryKib": "16777216"
+        },
+        {
+          "totalMs": 93286,
+          "phasesCompleted": 7,
+          "phasesTotal": 7,
+          "prepareMs": 3798,
+          "cacheClearMs": 20,
+          "bunDownloadMs": 702,
+          "bunUnpackMs": 760,
+          "cloneMs": 4208,
+          "installMs": 31633,
+          "typecheckMs": 44425,
+          "diskAfterClone": 0,
+          "diskAfterInstall": 0,
+          "diskAfterTypecheck": 0,
+          "commit": "08fb47373509ba64b13441061314eeacf4264f51",
+          "bunVersion": "1.3.14",
+          "nodeVersion": "v22.24.0",
+          "architecture": "x86_64",
+          "kernel": "Linux 4.19.0-gvisor",
+          "usableCpus": "8",
+          "cpuModel": "unknown",
+          "memoryKib": "16777216"
+        }
+      ],
+      "summary": {
+        "totalMs": {
+          "median": 93286,
+          "p95": 99639,
+          "p99": 99639
+        },
+        "prepareMs": {
+          "median": 3728,
+          "p95": 3798,
+          "p99": 3798
+        },
+        "bunDownloadMs": {
+          "median": 850,
+          "p95": 870,
+          "p99": 870
+        },
+        "bunUnpackMs": {
+          "median": 760,
+          "p95": 763,
+          "p99": 763
+        },
+        "cloneMs": {
+          "median": 4578,
+          "p95": 4816,
+          "p99": 4816
+        },
+        "installMs": {
+          "median": 31633,
+          "p95": 38605,
+          "p99": 38605
+        },
+        "typecheckMs": {
+          "median": 43221,
+          "p95": 44425,
+          "p99": 44425
+        }
+      },
+      "successRate": 1
+    }
+  ]
+}

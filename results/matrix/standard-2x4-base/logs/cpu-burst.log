@@ -1,0 +1,26 @@
+(node:2339034) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Sandbox CPU Burst (self-contained)
+Date: 2026-12-31T05:18:32.575Z
+Dry run: no platform ingest or reporting.
+
+Knobs: iterations=2, concurrency=1, staggerDelayMs=0, groupBy=round
+
+Interleaving 1 participant(s), 2 round(s) each.
+
+  [phron] Task 1/2: success {"resourceProfile":"1 vCPU / 2 GiB","resourceStatus":"provider-default","resourceNote":"No benchmark-level CPU/memory override; provider defaults are used.","createMs":1358.479101,"destroyMs":1314.4294760000002,"burstHeadroom":2.191605254726049,"cpuBurstScore":65.81866541500429,"effectiveCores":2.191605254726049,"baselineOpsPerSec":13.16,"burstOpsPerSec":28.84,"burstMs":3121,"burstDetected":true,"ok":true,"suite":"cpu-burst","metric":{"value":2.191605254726049,"unit":"x","higherIsBetter":true},"meta":{"provisionedCpu":1,"provisionedMemoryMb":4096,"numWorkers":4,"burstDetected":true,"peakRssMb":0,"oomKilled":false,"baselineMs":76,"burstMs":3121,"baselineOpsPerSec":13.16,"burstOpsPerSec":28.84,"effectiveCores":2.191605254726049,"burstHeadroom":2.191605254726049,"resourceProfile":"1 vCPU / 2 GiB","resourceStatus":"provider-default","resourceNote":"No benchmark-level CPU/memory override; provider defaults are used.","createMs":1358.479101,"destroyMs":1314.4294760000002},"replicateMs":[6528.5172299999995],"wallClockMs":6528.5172299999995}
+  [phron] Task 2/2: success {"resourceProfile":"1 vCPU / 2 GiB","resourceStatus":"provider-default","resourceNote":"No benchmark-level CPU/memory override; provider defaults are used.","createMs":1340.9438140000002,"destroyMs":833.9116539999995,"burstHeadroom":2.1174377224199286,"cpuBurstScore":65.50635686102586,"effectiveCores":2.1174377224199286,"baselineOpsPerSec":12.99,"burstOpsPerSec":27.5,"burstMs":3091,"burstDetected":true,"ok":true,"suite":"cpu-burst","metric":{"value":2.1174377224199286,"unit":"x","higherIsBetter":true},"meta":{"provisionedCpu":1,"provisionedMemoryMb":4096,"numWorkers":4,"burstDetected":true,"peakRssMb":0,"oomKilled":false,"baselineMs":77,"burstMs":3091,"baselineOpsPerSec":12.99,"burstOpsPerSec":27.5,"effectiveCores":2.1174377224199286,"burstHeadroom":2.1174377224199286,"resourceProfile":"1 vCPU / 2 GiB","resourceStatus":"provider-default","resourceNote":"No benchmark-level CPU/memory override; provider defaults are used.","createMs":1340.9438140000002,"destroyMs":833.9116539999995},"replicateMs":[6002.873794000001],"wallClockMs":6002.873794000001}
+  phron: done.
+All done. No platform run created.
+Results written to <local>
+Copied latest: <local>
+
+====================================================================================================
+  CPU BURST BENCHMARK RESULTS
+====================================================================================================
+Provider       | Score    | Burst? | Headroom (x) | Eff cores | Prov cores | Status    
+---------------+----------+--------+--------------+-----------+------------+------------+-----------
+phron          | 65.7     | YES    | 2.12x        | 2.1       | 1.0        | 2/2 OK    
+====================================================================================================
+  Composite score is based on burst headroom × success rate.
+

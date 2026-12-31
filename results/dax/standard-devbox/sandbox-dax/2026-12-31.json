@@ -1,0 +1,130 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T06:33:01.954Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "mode": "sandbox-dax",
+    "timeoutMs": 600000,
+    "scriptSource": "local",
+    "scriptPath": "benchmarks/scripts/dax-benchmark.sh"
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "mode": "sandbox-dax",
+      "iterations": [
+        {
+          "totalMs": 70667,
+          "phasesCompleted": 7,
+          "phasesTotal": 7,
+          "prepareMs": 8502,
+          "cacheClearMs": 120,
+          "bunDownloadMs": 946,
+          "bunUnpackMs": 677,
+          "cloneMs": 3987,
+          "installMs": 24354,
+          "typecheckMs": 27855,
+          "diskAfterClone": 352653312,
+          "diskAfterInstall": 3251683328,
+          "diskAfterTypecheck": 3255721984,
+          "commit": "08fb47373509ba64b13441061314eeacf4264f51",
+          "bunVersion": "1.3.14",
+          "nodeVersion": "v26.15.1",
+          "architecture": "x86_64",
+          "kernel": "Linux 6.18.62",
+          "usableCpus": "8",
+          "cpuModel": "Intel(R) Xeon(R) Gold 5412U",
+          "memoryKib": "16463468"
+        },
+        {
+          "totalMs": 78246,
+          "phasesCompleted": 7,
+          "phasesTotal": 7,
+          "prepareMs": 8904,
+          "cacheClearMs": 121,
+          "bunDownloadMs": 1642,
+          "bunUnpackMs": 669,
+          "cloneMs": 3491,
+          "installMs": 30023,
+          "typecheckMs": 29098,
+          "diskAfterClone": 352669696,
+          "diskAfterInstall": 3251761152,
+          "diskAfterTypecheck": 3255799808,
+          "commit": "08fb47373509ba64b13441061314eeacf4264f51",
+          "bunVersion": "1.3.14",
+          "nodeVersion": "v26.15.1",
+          "architecture": "x86_64",
+          "kernel": "Linux 6.18.62",
+          "usableCpus": "8",
+          "cpuModel": "Intel(R) Xeon(R) Gold 5412U",
+          "memoryKib": "16463468"
+        },
+        {
+          "totalMs": 75172,
+          "phasesCompleted": 7,
+          "phasesTotal": 7,
+          "prepareMs": 9078,
+          "cacheClearMs": 121,
+          "bunDownloadMs": 992,
+          "bunUnpackMs": 663,
+          "cloneMs": 3996,
+          "installMs": 27361,
+          "typecheckMs": 28764,
+          "diskAfterClone": 352653312,
+          "diskAfterInstall": 3251712000,
+          "diskAfterTypecheck": 3255746560,
+          "commit": "08fb47373509ba64b13441061314eeacf4264f51",
+          "bunVersion": "1.3.14",
+          "nodeVersion": "v26.15.1",
+          "architecture": "x86_64",
+          "kernel": "Linux 6.18.62",
+          "usableCpus": "8",
+          "cpuModel": "Intel(R) Xeon(R) Gold 5412U",
+          "memoryKib": "16463468"
+        }
+      ],
+      "summary": {
+        "totalMs": {
+          "median": 75172,
+          "p95": 78246,
+          "p99": 78246
+        },
+        "prepareMs": {
+          "median": 8904,
+          "p95": 9078,
+          "p99": 9078
+        },
+        "bunDownloadMs": {
+          "median": 992,
+          "p95": 1642,
+          "p99": 1642
+        },
+        "bunUnpackMs": {
+          "median": 669,
+          "p95": 677,
+          "p99": 677
+        },
+        "cloneMs": {
+          "median": 3987,
+          "p95": 3996,
+          "p99": 3996
+        },
+        "installMs": {
+          "median": 27361,
+          "p95": 30023,
+          "p99": 30023
+        },
+        "typecheckMs": {
+          "median": 28764,
+          "p95": 29098,
+          "p99": 29098
+        }
+      },
+      "successRate": 1
+    }
+  ]
+}

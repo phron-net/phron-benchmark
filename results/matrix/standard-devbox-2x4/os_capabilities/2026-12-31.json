@@ -1,0 +1,753 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T04:56:52.423Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "mode": "os-capabilities",
+    "unit": "score",
+    "timeoutMs": 300000,
+    "capabilities": [
+      "hwVirt",
+      "userns",
+      "mntns",
+      "utsns",
+      "ipcns",
+      "netns",
+      "pidns",
+      "cgroupV2",
+      "cgroupWritable",
+      "kvm",
+      "fuse",
+      "fuseOverlayfs",
+      "tun",
+      "loop",
+      "mknod",
+      "overlayfs",
+      "overlayMount",
+      "tmpfsMount",
+      "veth",
+      "bridge",
+      "nat",
+      "masquerade",
+      "dnat",
+      "dnsRedirect",
+      "conntrack",
+      "forwardChain",
+      "brNetfilter",
+      "ipForward",
+      "capSysAdmin",
+      "capNetAdmin",
+      "capMknod",
+      "clone3",
+      "root",
+      "dns",
+      "outboundHttps",
+      "privilegedPort",
+      "dockerdBinary",
+      "dockerRun"
+    ]
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "suite": "os-capabilities",
+      "mode": "os-capabilities",
+      "iterations": [
+        {
+          "ok": true,
+          "suite": "os-capabilities",
+          "metric": {
+            "value": 82.39,
+            "unit": "score",
+            "higherIsBetter": true
+          },
+          "meta": {
+            "taskIndex": 0,
+            "destroyMs": 944.1354610000008,
+            "destroyFailed": false,
+            "wallClockMs": 6413.600686,
+            "checksPassed": 26,
+            "checksTotal": 40,
+            "checksPassedPct": 65,
+            "provider": "phron",
+            "createMs": 1378.9111440000001,
+            "preflightMs": 3573.99994,
+            "preflightExitCode": 0,
+            "preflightRan": true,
+            "dockerdReady": true,
+            "passCount": 46,
+            "warnCount": 25,
+            "failCount": 0,
+            "capabilityScore": 82.39,
+            "verdict": "degraded",
+            "missingCaps": "hwVirt,cgroupWritable,kvm,fuse,fuseOverlayfs,tun,loop,mknod,overlayMount,capSysAdmin,capNetAdmin,capMknod,root,privilegedPort",
+            "cap_hwVirt": false,
+            "cap_userns": true,
+            "cap_mntns": true,
+            "cap_utsns": true,
+            "cap_ipcns": true,
+            "cap_netns": true,
+            "cap_pidns": true,
+            "cap_cgroupV2": true,
+            "cap_cgroupWritable": false,
+            "cap_kvm": false,
+            "cap_fuse": false,
+            "cap_fuseOverlayfs": false,
+            "cap_tun": false,
+            "cap_loop": false,
+            "cap_mknod": false,
+            "cap_overlayfs": true,
+            "cap_overlayMount": false,
+            "cap_tmpfsMount": true,
+            "cap_veth": true,
+            "cap_bridge": true,
+            "cap_nat": true,
+            "cap_masquerade": true,
+            "cap_dnat": true,
+            "cap_dnsRedirect": true,
+            "cap_conntrack": true,
+            "cap_forwardChain": true,
+            "cap_brNetfilter": true,
+            "cap_ipForward": true,
+            "cap_capSysAdmin": false,
+            "cap_capNetAdmin": false,
+            "cap_capMknod": false,
+            "cap_clone3": true,
+            "cap_root": false,
+            "cap_dns": true,
+            "cap_outboundHttps": true,
+            "cap_privilegedPort": false,
+            "cap_dockerdBinary": true,
+            "cap_dockerRun": true,
+            "features": {
+              "create": {
+                "passed": true
+              },
+              "hwVirt": {
+                "passed": false,
+                "error": "Hardware virtualization (vmx/svm) not supported"
+              },
+              "userns": {
+                "passed": true
+              },
+              "mntns": {
+                "passed": true
+              },
+              "utsns": {
+                "passed": true
+              },
+              "ipcns": {
+                "passed": true
+              },
+              "netns": {
+                "passed": true
+              },
+              "pidns": {
+                "passed": true
+              },
+              "cgroupV2": {
+                "passed": true
+              },
+              "cgroupWritable": {
+                "passed": false,
+                "error": "cgroup fs writable not supported"
+              },
+              "kvm": {
+                "passed": false,
+                "error": "/dev/kvm usable not supported"
+              },
+              "fuse": {
+                "passed": false,
+                "error": "/dev/fuse usable not supported"
+              },
+              "fuseOverlayfs": {
+                "passed": false,
+                "error": "fuse-overlayfs mount not supported"
+              },
+              "tun": {
+                "passed": false,
+                "error": "/dev/net/tun not supported"
+              },
+              "loop": {
+                "passed": false,
+                "error": "Loop devices not supported"
+              },
+              "mknod": {
+                "passed": false,
+                "error": "mknod (device cgroup) not supported"
+              },
+              "overlayfs": {
+                "passed": true
+              },
+              "overlayMount": {
+                "passed": false,
+                "error": "Overlay mount not supported"
+              },
+              "tmpfsMount": {
+                "passed": true
+              },
+              "veth": {
+                "passed": true
+              },
+              "bridge": {
+                "passed": true
+              },
+              "nat": {
+                "passed": true
+              },
+              "masquerade": {
+                "passed": true
+              },
+              "dnat": {
+                "passed": true
+              },
+              "dnsRedirect": {
+                "passed": true
+              },
+              "conntrack": {
+                "passed": true
+              },
+              "forwardChain": {
+                "passed": true
+              },
+              "brNetfilter": {
+                "passed": true
+              },
+              "ipForward": {
+                "passed": true
+              },
+              "capSysAdmin": {
+                "passed": false,
+                "error": "CAP_SYS_ADMIN not supported"
+              },
+              "capNetAdmin": {
+                "passed": false,
+                "error": "CAP_NET_ADMIN not supported"
+              },
+              "capMknod": {
+                "passed": false,
+                "error": "CAP_MKNOD not supported"
+              },
+              "clone3": {
+                "passed": true
+              },
+              "root": {
+                "passed": false,
+                "error": "running as root not supported"
+              },
+              "dns": {
+                "passed": true
+              },
+              "outboundHttps": {
+                "passed": true
+              },
+              "privilegedPort": {
+                "passed": false,
+                "error": "bind privileged ports not supported"
+              },
+              "dockerdBinary": {
+                "passed": true
+              },
+              "dockerRun": {
+                "passed": true
+              },
+              "destroy": {
+                "passed": true
+              }
+            },
+            "replicateMs": [
+              6413.600686
+            ]
+          }
+        },
+        {
+          "ok": true,
+          "suite": "os-capabilities",
+          "metric": {
+            "value": 82.39,
+            "unit": "score",
+            "higherIsBetter": true
+          },
+          "meta": {
+            "taskIndex": 1,
+            "destroyMs": 657.1738539999988,
+            "destroyFailed": false,
+            "wallClockMs": 5921.467753999999,
+            "checksPassed": 26,
+            "checksTotal": 40,
+            "checksPassedPct": 65,
+            "provider": "phron",
+            "createMs": 1305.1073610000003,
+            "preflightMs": 3450.7403539999996,
+            "preflightExitCode": 0,
+            "preflightRan": true,
+            "dockerdReady": true,
+            "passCount": 46,
+            "warnCount": 25,
+            "failCount": 0,
+            "capabilityScore": 82.39,
+            "verdict": "degraded",
+            "missingCaps": "hwVirt,cgroupWritable,kvm,fuse,fuseOverlayfs,tun,loop,mknod,overlayMount,capSysAdmin,capNetAdmin,capMknod,root,privilegedPort",
+            "cap_hwVirt": false,
+            "cap_userns": true,
+            "cap_mntns": true,
+            "cap_utsns": true,
+            "cap_ipcns": true,
+            "cap_netns": true,
+            "cap_pidns": true,
+            "cap_cgroupV2": true,
+            "cap_cgroupWritable": false,
+            "cap_kvm": false,
+            "cap_fuse": false,
+            "cap_fuseOverlayfs": false,
+            "cap_tun": false,
+            "cap_loop": false,
+            "cap_mknod": false,
+            "cap_overlayfs": true,
+            "cap_overlayMount": false,
+            "cap_tmpfsMount": true,
+            "cap_veth": true,
+            "cap_bridge": true,
+            "cap_nat": true,
+            "cap_masquerade": true,
+            "cap_dnat": true,
+            "cap_dnsRedirect": true,
+            "cap_conntrack": true,
+            "cap_forwardChain": true,
+            "cap_brNetfilter": true,
+            "cap_ipForward": true,
+            "cap_capSysAdmin": false,
+            "cap_capNetAdmin": false,
+            "cap_capMknod": false,
+            "cap_clone3": true,
+            "cap_root": false,
+            "cap_dns": true,
+            "cap_outboundHttps": true,
+            "cap_privilegedPort": false,
+            "cap_dockerdBinary": true,
+            "cap_dockerRun": true,
+            "features": {
+              "create": {
+                "passed": true
+              },
+              "hwVirt": {
+                "passed": false,
+                "error": "Hardware virtualization (vmx/svm) not supported"
+              },
+              "userns": {
+                "passed": true
+              },
+              "mntns": {
+                "passed": true
+              },
+              "utsns": {
+                "passed": true
+              },
+              "ipcns": {
+                "passed": true
+              },
+              "netns": {
+                "passed": true
+              },
+              "pidns": {
+                "passed": true
+              },
+              "cgroupV2": {
+                "passed": true
+              },
+              "cgroupWritable": {
+                "passed": false,
+                "error": "cgroup fs writable not supported"
+              },
+              "kvm": {
+                "passed": false,
+                "error": "/dev/kvm usable not supported"
+              },
+              "fuse": {
+                "passed": false,
+                "error": "/dev/fuse usable not supported"
+              },
+              "fuseOverlayfs": {
+                "passed": false,
+                "error": "fuse-overlayfs mount not supported"
+              },
+              "tun": {
+                "passed": false,
+                "error": "/dev/net/tun not supported"
+              },
+              "loop": {
+                "passed": false,
+                "error": "Loop devices not supported"
+              },
+              "mknod": {
+                "passed": false,
+                "error": "mknod (device cgroup) not supported"
+              },
+              "overlayfs": {
+                "passed": true
+              },
+              "overlayMount": {
+                "passed": false,
+                "error": "Overlay mount not supported"
+              },
+              "tmpfsMount": {
+                "passed": true
+              },
+              "veth": {
+                "passed": true
+              },
+              "bridge": {
+                "passed": true
+              },
+              "nat": {
+                "passed": true
+              },
+              "masquerade": {
+                "passed": true
+              },
+              "dnat": {
+                "passed": true
+              },
+              "dnsRedirect": {
+                "passed": true
+              },
+              "conntrack": {
+                "passed": true
+              },
+              "forwardChain": {
+                "passed": true
+              },
+              "brNetfilter": {
+                "passed": true
+              },
+              "ipForward": {
+                "passed": true
+              },
+              "capSysAdmin": {
+                "passed": false,
+                "error": "CAP_SYS_ADMIN not supported"
+              },
+              "capNetAdmin": {
+                "passed": false,
+                "error": "CAP_NET_ADMIN not supported"
+              },
+              "capMknod": {
+                "passed": false,
+                "error": "CAP_MKNOD not supported"
+              },
+              "clone3": {
+                "passed": true
+              },
+              "root": {
+                "passed": false,
+                "error": "running as root not supported"
+              },
+              "dns": {
+                "passed": true
+              },
+              "outboundHttps": {
+                "passed": true
+              },
+              "privilegedPort": {
+                "passed": false,
+                "error": "bind privileged ports not supported"
+              },
+              "dockerdBinary": {
+                "passed": true
+              },
+              "dockerRun": {
+                "passed": true
+              },
+              "destroy": {
+                "passed": true
+              }
+            },
+            "replicateMs": [
+              5921.467753999999
+            ]
+          }
+        },
+        {
+          "ok": true,
+          "suite": "os-capabilities",
+          "metric": {
+            "value": 82.39,
+            "unit": "score",
+            "higherIsBetter": true
+          },
+          "meta": {
+            "taskIndex": 2,
+            "destroyMs": 890.4297160000024,
+            "destroyFailed": false,
+            "wallClockMs": 6358.771506000001,
+            "checksPassed": 26,
+            "checksTotal": 40,
+            "checksPassedPct": 65,
+            "provider": "phron",
+            "createMs": 1170.8005520000006,
+            "preflightMs": 3810.0961100000004,
+            "preflightExitCode": 0,
+            "preflightRan": true,
+            "dockerdReady": true,
+            "passCount": 46,
+            "warnCount": 25,
+            "failCount": 0,
+            "capabilityScore": 82.39,
+            "verdict": "degraded",
+            "missingCaps": "hwVirt,cgroupWritable,kvm,fuse,fuseOverlayfs,tun,loop,mknod,overlayMount,capSysAdmin,capNetAdmin,capMknod,root,privilegedPort",
+            "cap_hwVirt": false,
+            "cap_userns": true,
+            "cap_mntns": true,
+            "cap_utsns": true,
+            "cap_ipcns": true,
+            "cap_netns": true,
+            "cap_pidns": true,
+            "cap_cgroupV2": true,
+            "cap_cgroupWritable": false,
+            "cap_kvm": false,
+            "cap_fuse": false,
+            "cap_fuseOverlayfs": false,
+            "cap_tun": false,
+            "cap_loop": false,
+            "cap_mknod": false,
+            "cap_overlayfs": true,
+            "cap_overlayMount": false,
+            "cap_tmpfsMount": true,
+            "cap_veth": true,
+            "cap_bridge": true,
+            "cap_nat": true,
+            "cap_masquerade": true,
+            "cap_dnat": true,
+            "cap_dnsRedirect": true,
+            "cap_conntrack": true,
+            "cap_forwardChain": true,
+            "cap_brNetfilter": true,
+            "cap_ipForward": true,
+            "cap_capSysAdmin": false,
+            "cap_capNetAdmin": false,
+            "cap_capMknod": false,
+            "cap_clone3": true,
+            "cap_root": false,
+            "cap_dns": true,
+            "cap_outboundHttps": true,
+            "cap_privilegedPort": false,
+            "cap_dockerdBinary": true,
+            "cap_dockerRun": true,
+            "features": {
+              "create": {
+                "passed": true
+              },
+              "hwVirt": {
+                "passed": false,
+                "error": "Hardware virtualization (vmx/svm) not supported"
+              },
+              "userns": {
+                "passed": true
+              },
+              "mntns": {
+                "passed": true
+              },
+              "utsns": {
+                "passed": true
+              },
+              "ipcns": {
+                "passed": true
+              },
+              "netns": {
+                "passed": true
+              },
+              "pidns": {
+                "passed": true
+              },
+              "cgroupV2": {
+                "passed": true
+              },
+              "cgroupWritable": {
+                "passed": false,
+                "error": "cgroup fs writable not supported"
+              },
+              "kvm": {
+                "passed": false,
+                "error": "/dev/kvm usable not supported"
+              },
+              "fuse": {
+                "passed": false,
+                "error": "/dev/fuse usable not supported"
+              },
+              "fuseOverlayfs": {
+                "passed": false,
+                "error": "fuse-overlayfs mount not supported"
+              },
+              "tun": {
+                "passed": false,
+                "error": "/dev/net/tun not supported"
+              },
+              "loop": {
+                "passed": false,
+                "error": "Loop devices not supported"
+              },
+              "mknod": {
+                "passed": false,
+                "error": "mknod (device cgroup) not supported"
+              },
+              "overlayfs": {
+                "passed": true
+              },
+              "overlayMount": {
+                "passed": false,
+                "error": "Overlay mount not supported"
+              },
+              "tmpfsMount": {
+                "passed": true
+              },
+              "veth": {
+                "passed": true
+              },
+              "bridge": {
+                "passed": true
+              },
+              "nat": {
+                "passed": true
+              },
+              "masquerade": {
+                "passed": true
+              },
+              "dnat": {
+                "passed": true
+              },
+              "dnsRedirect": {
+                "passed": true
+              },
+              "conntrack": {
+                "passed": true
+              },
+              "forwardChain": {
+                "passed": true
+              },
+              "brNetfilter": {
+                "passed": true
+              },
+              "ipForward": {
+                "passed": true
+              },
+              "capSysAdmin": {
+                "passed": false,
+                "error": "CAP_SYS_ADMIN not supported"
+              },
+              "capNetAdmin": {
+                "passed": false,
+                "error": "CAP_NET_ADMIN not supported"
+              },
+              "capMknod": {
+                "passed": false,
+                "error": "CAP_MKNOD not supported"
+              },
+              "clone3": {
+                "passed": true
+              },
+              "root": {
+                "passed": false,
+                "error": "running as root not supported"
+              },
+              "dns": {
+                "passed": true
+              },
+              "outboundHttps": {
+                "passed": true
+              },
+              "privilegedPort": {
+                "passed": false,
+                "error": "bind privileged ports not supported"
+              },
+              "dockerdBinary": {
+                "passed": true
+              },
+              "dockerRun": {
+                "passed": true
+              },
+              "destroy": {
+                "passed": true
+              }
+            },
+            "replicateMs": [
+              6358.771506000001
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "capabilityScore": {
+          "median": 82.39,
+          "p95": 82.39,
+          "p99": 82.39,
+          "min": 82.39,
+          "max": 82.39,
+          "avg": 82.39
+        },
+        "preflightMs": {
+          "median": 3574,
+          "p95": 3810.1,
+          "p99": 3810.1,
+          "min": 3450.74,
+          "max": 3810.1,
+          "avg": 3611.61
+        },
+        "createMs": {
+          "median": 1305.11,
+          "p95": 1378.91,
+          "p99": 1378.91,
+          "min": 1170.8,
+          "max": 1378.91,
+          "avg": 1284.94
+        },
+        "passCount": {
+          "median": 46,
+          "p95": 46,
+          "p99": 46,
+          "min": 46,
+          "max": 46,
+          "avg": 46
+        },
+        "warnCount": {
+          "median": 25,
+          "p95": 25,
+          "p99": 25,
+          "min": 25,
+          "max": 25,
+          "avg": 25
+        },
+        "failCount": {
+          "median": 0,
+          "p95": 0,
+          "p99": 0,
+          "min": 0,
+          "max": 0,
+          "avg": 0
+        }
+      },
+      "wallClockMs": 18693.84,
+      "replicateMs": [
+        6413.6,
+        5921.47,
+        6358.77
+      ],
+      "compositeScore": 82.39,
+      "successRate": 1,
+      "n": 3,
+      "scoreBeforeReliability": 82.39,
+      "meta": {
+        "dockerdReady": true,
+        "verdict": "degraded",
+        "checksTotal": 40,
+        "passCount": 138,
+        "warnCount": 75,
+        "failCount": 0,
+        "missingCaps": "hwVirt,cgroupWritable,kvm,fuse,fuseOverlayfs,tun,loop,mknod,overlayMount,capSysAdmin,capNetAdmin,capMknod,root,privilegedPort"
+      }
+    }
+  ]
+}

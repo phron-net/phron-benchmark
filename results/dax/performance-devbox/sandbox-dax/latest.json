@@ -1,0 +1,130 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T06:36:22.039Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "mode": "sandbox-dax",
+    "timeoutMs": 600000,
+    "scriptSource": "local",
+    "scriptPath": "benchmarks/scripts/dax-benchmark.sh"
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "mode": "sandbox-dax",
+      "iterations": [
+        {
+          "totalMs": 60285,
+          "phasesCompleted": 7,
+          "phasesTotal": 7,
+          "prepareMs": 6882,
+          "cacheClearMs": 77,
+          "bunDownloadMs": 863,
+          "bunUnpackMs": 397,
+          "cloneMs": 3275,
+          "installMs": 25020,
+          "typecheckMs": 20276,
+          "diskAfterClone": 352677888,
+          "diskAfterInstall": 3251728384,
+          "diskAfterTypecheck": 3255762944,
+          "commit": "08fb47373509ba64b13441061314eeacf4264f51",
+          "bunVersion": "1.3.14",
+          "nodeVersion": "v26.15.1",
+          "architecture": "x86_64",
+          "kernel": "Linux 6.18.62",
+          "usableCpus": "8",
+          "cpuModel": "AMD Ryzen 9 7950X3D 16-Core Processor",
+          "memoryKib": "16463468"
+        },
+        {
+          "totalMs": 63424,
+          "phasesCompleted": 7,
+          "phasesTotal": 7,
+          "prepareMs": 7123,
+          "cacheClearMs": 77,
+          "bunDownloadMs": 837,
+          "bunUnpackMs": 402,
+          "cloneMs": 3144,
+          "installMs": 27947,
+          "typecheckMs": 20512,
+          "diskAfterClone": 352653312,
+          "diskAfterInstall": 3251716096,
+          "diskAfterTypecheck": 3255750656,
+          "commit": "08fb47373509ba64b13441061314eeacf4264f51",
+          "bunVersion": "1.3.14",
+          "nodeVersion": "v26.15.1",
+          "architecture": "x86_64",
+          "kernel": "Linux 6.18.62",
+          "usableCpus": "8",
+          "cpuModel": "AMD Ryzen 9 7950X3D 16-Core Processor",
+          "memoryKib": "16463468"
+        },
+        {
+          "totalMs": 67139,
+          "phasesCompleted": 7,
+          "phasesTotal": 7,
+          "prepareMs": 7155,
+          "cacheClearMs": 86,
+          "bunDownloadMs": 761,
+          "bunUnpackMs": 398,
+          "cloneMs": 3169,
+          "installMs": 26581,
+          "typecheckMs": 24982,
+          "diskAfterClone": 352677888,
+          "diskAfterInstall": 3251703808,
+          "diskAfterTypecheck": 3255738368,
+          "commit": "08fb47373509ba64b13441061314eeacf4264f51",
+          "bunVersion": "1.3.14",
+          "nodeVersion": "v26.15.1",
+          "architecture": "x86_64",
+          "kernel": "Linux 6.18.62",
+          "usableCpus": "8",
+          "cpuModel": "AMD Ryzen 9 7950X3D 16-Core Processor",
+          "memoryKib": "16463468"
+        }
+      ],
+      "summary": {
+        "totalMs": {
+          "median": 63424,
+          "p95": 67139,
+          "p99": 67139
+        },
+        "prepareMs": {
+          "median": 7123,
+          "p95": 7155,
+          "p99": 7155
+        },
+        "bunDownloadMs": {
+          "median": 837,
+          "p95": 863,
+          "p99": 863
+        },
+        "bunUnpackMs": {
+          "median": 398,
+          "p95": 402,
+          "p99": 402
+        },
+        "cloneMs": {
+          "median": 3169,
+          "p95": 3275,
+          "p99": 3275
+        },
+        "installMs": {
+          "median": 26581,
+          "p95": 27947,
+          "p99": 27947
+        },
+        "typecheckMs": {
+          "median": 20512,
+          "p95": 24982,
+          "p99": 24982
+        }
+      },
+      "successRate": 1
+    }
+  ]
+}

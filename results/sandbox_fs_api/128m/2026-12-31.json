@@ -1,0 +1,163 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T04:07:46.020Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "mode": "sandbox-fs-api",
+    "ceiling": 120000,
+    "unit": "ms",
+    "timeoutMs": 300000,
+    "sizeSweepBytes": [
+      40960,
+      1048576,
+      16777216,
+      67108864,
+      134217728
+    ]
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "suite": "sandbox-fs-api",
+      "mode": "sandbox-fs-api",
+      "iterations": [
+        {
+          "ok": false,
+          "suite": "sandbox-fs-api",
+          "reason": "error",
+          "error": "413: <html>\r\n<head><title>413 Payload Too Large</title></head>\r\n<body>\r\n<center><h1>413 Payload Too Large</h1></center>\r\n<hr><center>cloudflare</center>\r\n</body>\r\n</html>\r\n",
+          "meta": {
+            "taskIndex": 4,
+            "file_size": "128m",
+            "fileSizeBytes": 134217728,
+            "sandboxId": "redacted-id",
+            "failedStage": "write-128m",
+            "errorMessage": "413: <html>\r\n<head><title>413 Payload Too Large</title></head>\r\n<body>\r\n<center><h1>413 Payload Too Large</h1></center>\r\n<hr><center>cloudflare</center>\r\n</body>\r\n</html>\r\n",
+            "completedSizes": 4,
+            "sweepCompletion": 80,
+            "sweepScore": 0,
+            "rankScore": 80,
+            "destroyMs": 872.8585860000021,
+            "wallClockMs": 12808.070875999998,
+            "provider": "phron",
+            "baseDir": "bench/fs-phron",
+            "sizes": "40k,1m,16m,64m,128m",
+            "replicateMs": [
+              12808.070875999998
+            ],
+            "taskStatus": "error"
+          }
+        },
+        {
+          "ok": false,
+          "suite": "sandbox-fs-api",
+          "reason": "error",
+          "error": "413: <html>\r\n<head><title>413 Payload Too Large</title></head>\r\n<body>\r\n<center><h1>413 Payload Too Large</h1></center>\r\n<hr><center>cloudflare</center>\r\n</body>\r\n</html>\r\n",
+          "meta": {
+            "taskIndex": 9,
+            "file_size": "128m",
+            "fileSizeBytes": 134217728,
+            "sandboxId": "redacted-id",
+            "failedStage": "write-128m",
+            "errorMessage": "413: <html>\r\n<head><title>413 Payload Too Large</title></head>\r\n<body>\r\n<center><h1>413 Payload Too Large</h1></center>\r\n<hr><center>cloudflare</center>\r\n</body>\r\n</html>\r\n",
+            "completedSizes": 4,
+            "sweepCompletion": 80,
+            "sweepScore": 0,
+            "rankScore": 80,
+            "destroyMs": 1145.5355439999985,
+            "wallClockMs": 13851.56566600001,
+            "provider": "phron",
+            "baseDir": "bench/fs-phron",
+            "sizes": "40k,1m,16m,64m,128m",
+            "replicateMs": [
+              13851.56566600001
+            ],
+            "taskStatus": "error"
+          }
+        }
+      ],
+      "summary": {
+        "size40kWriteMs": {
+          "median": 0
+        },
+        "size40kReadMs": {
+          "median": 0
+        },
+        "size40kDeleteMs": {
+          "median": 0
+        },
+        "size40kMs": {
+          "median": 0
+        },
+        "size1mWriteMs": {
+          "median": 0
+        },
+        "size1mReadMs": {
+          "median": 0
+        },
+        "size1mDeleteMs": {
+          "median": 0
+        },
+        "size1mMs": {
+          "median": 0
+        },
+        "size16mWriteMs": {
+          "median": 0
+        },
+        "size16mReadMs": {
+          "median": 0
+        },
+        "size16mDeleteMs": {
+          "median": 0
+        },
+        "size16mMs": {
+          "median": 0
+        },
+        "size64mWriteMs": {
+          "median": 0
+        },
+        "size64mReadMs": {
+          "median": 0
+        },
+        "size64mDeleteMs": {
+          "median": 0
+        },
+        "size64mMs": {
+          "median": 0
+        },
+        "size128mWriteMs": {
+          "median": 0
+        },
+        "size128mReadMs": {
+          "median": 0
+        },
+        "size128mDeleteMs": {
+          "median": 0
+        },
+        "size128mMs": {
+          "median": 0
+        }
+      },
+      "wallClockMs": 26659.64,
+      "replicateMs": [
+        12808.07,
+        13851.57
+      ],
+      "compositeScore": 0,
+      "successRate": 0,
+      "n": 0,
+      "scoreBeforeReliability": 0,
+      "meta": {
+        "maxFileBytes": 0,
+        "breakReason": "no_size_completed",
+        "breakAtBytes": 134217728,
+        "failedStage": "write-128m",
+        "errorMessage": "413: <html>\r\n<head><title>413 Payload Too Large</title></head>\r\n<body>\r\n<center><h1>413 Payload Too Large</h1></center>\r\n<hr><center>cloudflare</center>\r\n</body>\r\n</html>\r\n"
+      }
+    }
+  ]
+}

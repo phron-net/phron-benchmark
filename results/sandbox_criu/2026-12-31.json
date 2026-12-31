@@ -1,0 +1,54 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T04:19:21.951Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "benchmarkSlug": "sandbox-criu",
+    "iterations": 1,
+    "concurrency": 1
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "features": {
+        "create": {
+          "passed": true
+        },
+        "privileges": {
+          "passed": false,
+          "error": "root lacks caps: CapEff=00000000200004eb (CAP_SYS_PTRACE no, CAP_SYS_ADMIN|CAP_CHECKPOINT_RESTORE no)"
+        },
+        "kernel": {
+          "passed": false,
+          "error": "gVisor sandbox kernel (4.19.0-gvisor) — no CRIU"
+        },
+        "criu_install": {
+          "passed": true
+        },
+        "criu_check": {
+          "passed": false,
+          "error": "criu check failed (exit 1): CRIU needs to have the CAP_SYS_ADMIN or the CAP_CHECKPOINT_RESTORE capability:\nsetcap cap_checkpoint_restore+eip criu"
+        },
+        "dump": {
+          "passed": false,
+          "error": "blocked by criu_check"
+        },
+        "restore": {
+          "passed": false,
+          "error": "blocked by dump"
+        },
+        "memory_preserved": {
+          "passed": false,
+          "error": "blocked by restore"
+        },
+        "destroy": {
+          "passed": true
+        }
+      }
+    }
+  ]
+}

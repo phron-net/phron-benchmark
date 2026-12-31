@@ -1,0 +1,63 @@
+{
+  "version": "1.1",
+  "timestamp": "2026-12-31T05:11:04.009Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "iterations": 10,
+    "timeoutMs": 120000
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "mode": "concurrent",
+      "concurrency": 10,
+      "wallClockMs": 22889.47,
+      "timeToFirstReadyMs": 1807.66,
+      "iterations": [
+        {
+          "ttiMs": 1807.66
+        },
+        {
+          "ttiMs": 1813.71
+        },
+        {
+          "ttiMs": 1886.13
+        },
+        {
+          "ttiMs": 1817.54
+        },
+        {
+          "ttiMs": 1712.52
+        },
+        {
+          "ttiMs": 1549.18
+        },
+        {
+          "ttiMs": 1470.93
+        },
+        {
+          "ttiMs": 1611.42
+        },
+        {
+          "ttiMs": 1529.79
+        },
+        {
+          "ttiMs": 2057.47
+        }
+      ],
+      "summary": {
+        "ttiMs": {
+          "median": 1760.09,
+          "p95": 2057.47,
+          "p99": 2057.47
+        }
+      },
+      "compositeScore": 81.21,
+      "successRate": 1
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T04:17:21.595Z",
+  "results": [
+    {
+      "provider": "phron",
+      "mechanism": "template",
+      "iterations": [
+        {
+          "mechanism": "template",
+          "image_ref": "ubuntu:24.04",
+          "reference_image": "ubuntu:24.04",
+          "createMs": 874.4293130000001,
+          "markerMs": 474.962583,
+          "verified": true,
+          "ttiMs": 1349.391896,
+          "destroyMs": 667.8430179999996
+        },
+        {
+          "mechanism": "template",
+          "image_ref": "ubuntu:24.04",
+          "reference_image": "ubuntu:24.04",
+          "createMs": 759.9661340000002,
+          "markerMs": 496.5608259999999,
+          "verified": true,
+          "ttiMs": 1256.5269600000001,
+          "destroyMs": 603.3514670000004
+        },
+        {
+          "mechanism": "template",
+          "image_ref": "ubuntu:24.04",
+          "reference_image": "ubuntu:24.04",
+          "createMs": 920.7532919999994,
+          "markerMs": 510.7511119999999,
+          "verified": true,
+          "ttiMs": 1431.5044039999993,
+          "destroyMs": 982.7372959999993
+        },
+        {
+          "mechanism": "template",
+          "image_ref": "ubuntu:24.04",
+          "reference_image": "ubuntu:24.04",
+          "createMs": 427.3417840000002,
+          "markerMs": 497.12186699999984,
+          "verified": true,
+          "ttiMs": 924.463651,
+          "destroyMs": 837.9990139999991
+        },
+        {
+          "mechanism": "template",
+          "image_ref": "ubuntu:24.04",
+          "reference_image": "ubuntu:24.04",
+          "createMs": 439.2991579999998,
+          "markerMs": 488.7305800000013,
+          "verified": true,
+          "ttiMs": 928.0297380000011,
+          "destroyMs": 576.0951619999996
+        }
+      ],
+      "records": [
+        {
+          "taskIndex": 0,
+          "status": "success",
+          "data": {
+            "mechanism": "template",
+            "image_ref": "ubuntu:24.04",
+            "reference_image": "ubuntu:24.04",
+            "createMs": 874.4293130000001,
+            "markerMs": 474.962583,
+            "verified": true,
+            "ttiMs": 1349.391896,
+            "destroyMs": 667.8430179999996
+          }
+        },
+        {
+          "taskIndex": 1,
+          "status": "success",
+          "data": {
+            "mechanism": "template",
+            "image_ref": "ubuntu:24.04",
+            "reference_image": "ubuntu:24.04",
+            "createMs": 759.9661340000002,
+            "markerMs": 496.5608259999999,
+            "verified": true,
+            "ttiMs": 1256.5269600000001,
+            "destroyMs": 603.3514670000004
+          }
+        },
+        {
+          "taskIndex": 2,
+          "status": "success",
+          "data": {
+            "mechanism": "template",
+            "image_ref": "ubuntu:24.04",
+            "reference_image": "ubuntu:24.04",
+            "createMs": 920.7532919999994,
+            "markerMs": 510.7511119999999,
+            "verified": true,
+            "ttiMs": 1431.5044039999993,
+            "destroyMs": 982.7372959999993
+          }
+        },
+        {
+          "taskIndex": 3,
+          "status": "success",
+          "data": {
+            "mechanism": "template",
+            "image_ref": "ubuntu:24.04",
+            "reference_image": "ubuntu:24.04",
+            "createMs": 427.3417840000002,
+            "markerMs": 497.12186699999984,
+            "verified": true,
+            "ttiMs": 924.463651,
+            "destroyMs": 837.9990139999991
+          }
+        },
+        {
+          "taskIndex": 4,
+          "status": "success",
+          "data": {
+            "mechanism": "template",
+            "image_ref": "ubuntu:24.04",
+            "reference_image": "ubuntu:24.04",
+            "createMs": 439.2991579999998,
+            "markerMs": 488.7305800000013,
+            "verified": true,
+            "ttiMs": 928.0297380000011,
+            "destroyMs": 576.0951619999996
+          }
+        }
+      ],
+      "summary": {
+        "ttiMs": {
+          "median": 1256.5269600000001,
+          "p95": 1431.5044039999993,
+          "p99": 1431.5044039999993
+        },
+        "createMs": {
+          "median": 759.9661340000002,
+          "p95": 920.7532919999994,
+          "p99": 920.7532919999994
+        },
+        "markerMs": {
+          "median": 496.5608259999999,
+          "p95": 510.7511119999999,
+          "p99": 510.7511119999999
+        },
+        "destroyMs": {
+          "median": 667.8430179999996,
+          "p95": 982.7372959999993,
+          "p99": 982.7372959999993
+        }
+      },
+      "compositeScore": 81.90545104538933,
+      "successRate": 1
+    }
+  ]
+}

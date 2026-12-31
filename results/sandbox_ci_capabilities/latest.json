@@ -1,0 +1,78 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T04:12:17.341Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "benchmarkSlug": "sandbox-ci-capabilities",
+    "iterations": 1,
+    "concurrency": 1
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "features": {
+        "create": {
+          "passed": true
+        },
+        "exec": {
+          "passed": true
+        },
+        "reconnect": {
+          "passed": true
+        },
+        "concurrent": {
+          "passed": true
+        },
+        "detached": {
+          "passed": true
+        },
+        "workspace": {
+          "passed": true
+        },
+        "runtime": {
+          "passed": true
+        },
+        "egress": {
+          "passed": true
+        },
+        "git": {
+          "passed": true
+        },
+        "sizing": {
+          "passed": false,
+          "error": "below the Actions floor: 2 vCPU < 4, 2048 MiB < 7800 MiB, 4096 MiB disk < 14000 MiB"
+        },
+        "dockerd": {
+          "passed": false,
+          "error": "dockerd bring-up failed (exit 1): time=\"2026-12-31T04:08:24.258239364Z\" level=info msg=serving... address=/var/run/docker/containerd/containerd.sock\ntime=\"2026-12-31T04:08:24.258255743Z\" level=info msg=\"containerd successfully booted in 0.016270s\"\ntime=\"2026-12-31T04:08:25.175341847Z\" level=info msg=\"OTEL tracing is not configured, using no-op tracer provider\"\ntime=\"2026-12-31T04:08:25.175412578Z\" level=warning msg=\"unable to modify root key limit, number of containers could be limited by this quota: open /proc/sys/kernel/keys/root_maxkeys: no such file or directory\"\ntime=\"2026-12-31T04:08:25.189496365Z\" level=warning msg=\"Failed to configure golang's threads limit: open /proc/sys/kernel/threads-max: no such file or directory\"\ntime=\"2026-12-31T04:08:25.194300722Z\" level=info msg=\"stopping healthcheck following graceful shutdown\" module=libcontainerd\ntime=\"2026-12-31T04:08:25.194315392Z\" level=info msg=\"stopping event stream following graceful shutdown\" error=\"context canceled\" module=libcontainerd namespace=plugins.moby\nfailed to start daemon: Devices cgroup isn't mounted"
+        },
+        "docker_pull": {
+          "passed": false,
+          "error": "docker pull alpine:latest failed (exit 1): Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?"
+        },
+        "docker_run": {
+          "passed": false,
+          "error": "container output missing marker: stdout=\"\" stderr=\"docker: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?.\nSee 'docker run --help'.\""
+        },
+        "docker_detached": {
+          "passed": false,
+          "error": "detached container output missing: stdout=\"\""
+        },
+        "docker_net": {
+          "passed": false,
+          "error": "container-to-container networking failed (exit 125): stdout=\"\" stderr=\"docker: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?.\nSee 'docker run --help'.\ndocker: Cannot connect to the Docker daemon at unix:///var/run/docker.sock. Is the docker daemon running?.\nSee 'docker run --help'.\""
+        },
+        "deadline": {
+          "passed": true
+        },
+        "destroy": {
+          "passed": true
+        }
+      }
+    }
+  ]
+}

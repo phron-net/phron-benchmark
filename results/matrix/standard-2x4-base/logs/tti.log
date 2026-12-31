@@ -1,0 +1,27 @@
+◇ injected env (0) from benchmarks/.env
+(node:2336750) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Sandbox TTI (Burst) (self-contained)
+Date: 2026-12-31T05:17:49.581Z
+Dry run: no platform ingest or reporting.
+
+Knobs: iterations=10, concurrency=1, staggerDelayMs=0, groupBy=participant
+
+======================================================================
+  Participant: phron
+======================================================================
+  [phron] Task 1/10: success {"ttiMs":1411.0453310000003}
+  [phron] Task 2/10: success {"ttiMs":1044.3107360000004}
+  [phron] Task 3/10: success {"ttiMs":1191.7305310000002}
+  [phron] Task 4/10: success {"ttiMs":955.8032559999992}
+  [phron] Task 5/10: success {"ttiMs":1142.8383080000003}
+  [phron] Task 6/10: success {"ttiMs":1398.342224}
+  [phron] Task 7/10: success {"ttiMs":1136.4133169999986}
+  [phron] Task 8/10: success {"ttiMs":1377.635429}
+  [phron] Task 9/10: success {"ttiMs":1382.4835990000029}
+  [phron] Task 10/10: success {"ttiMs":1319.671083000001}
+  Done: 10/10 succeeded.
+
+All done. No platform run created.
+Results written to <local>
+Copied latest: <local>

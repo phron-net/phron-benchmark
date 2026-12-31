@@ -1,0 +1,214 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T05:18:30.031Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "mode": "pause-resume",
+    "unit": "ms",
+    "higherIsBetter": false,
+    "pauseWaitMs": 0
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "suite": "pause-resume",
+      "mode": "pause-resume",
+      "iterations": [
+        {
+          "ok": true,
+          "suite": "pause-resume",
+          "metric": {
+            "value": 5819.3,
+            "unit": "ms",
+            "higherIsBetter": false
+          },
+          "meta": {
+            "createMs": 781.5212059999999,
+            "populateMs": 1414.0425140000002,
+            "pauseMs": 1492.2981870000003,
+            "pauseModel": "native",
+            "pauseVia": "shared.pause",
+            "pausedStatus": "stopped",
+            "resumeMs": 1018.0118659999998,
+            "sameBox": true,
+            "prePauseSandboxId": "redacted-id",
+            "postResumeSandboxId": "redacted-id",
+            "verifyMs": 465.27857199999926,
+            "verifyPassed": true,
+            "destroyMs": 647.6672250000001,
+            "wallClockMs": 5819.296393,
+            "provider": "phron",
+            "pauseWaitMs": 0,
+            "pauseSupported": true,
+            "pauseError": null,
+            "replicateMs": [
+              5819.296393
+            ]
+          }
+        },
+        {
+          "ok": true,
+          "suite": "pause-resume",
+          "metric": {
+            "value": 5173.96,
+            "unit": "ms",
+            "higherIsBetter": false
+          },
+          "meta": {
+            "createMs": 504.322267999999,
+            "populateMs": 1392.1448359999995,
+            "pauseMs": 897.6181280000001,
+            "pauseModel": "native",
+            "pauseVia": "shared.pause",
+            "pausedStatus": "stopped",
+            "resumeMs": 1267.9731339999998,
+            "sameBox": true,
+            "prePauseSandboxId": "redacted-id",
+            "postResumeSandboxId": "redacted-id",
+            "verifyMs": 469.1047639999997,
+            "verifyPassed": true,
+            "destroyMs": 642.5899920000011,
+            "wallClockMs": 5173.955102000001,
+            "provider": "phron",
+            "pauseWaitMs": 0,
+            "pauseSupported": true,
+            "pauseError": null,
+            "replicateMs": [
+              5173.955102000001
+            ]
+          }
+        },
+        {
+          "ok": true,
+          "suite": "pause-resume",
+          "metric": {
+            "value": 8024.66,
+            "unit": "ms",
+            "higherIsBetter": false
+          },
+          "meta": {
+            "createMs": 867.6592629999996,
+            "populateMs": 1439.2437819999996,
+            "pauseMs": 2159.6547069999997,
+            "pauseModel": "native",
+            "pauseVia": "shared.pause",
+            "pausedStatus": "stopped",
+            "resumeMs": 2103.8516600000003,
+            "sameBox": true,
+            "prePauseSandboxId": "redacted-id",
+            "postResumeSandboxId": "redacted-id",
+            "verifyMs": 433.49470999999903,
+            "verifyPassed": true,
+            "destroyMs": 1020.680508999998,
+            "wallClockMs": 8024.656036999999,
+            "provider": "phron",
+            "pauseWaitMs": 0,
+            "pauseSupported": true,
+            "pauseError": null,
+            "replicateMs": [
+              8024.656036999999
+            ]
+          }
+        }
+      ],
+      "summary": {
+        "createMs": {
+          "median": 781.52,
+          "p95": 867.66,
+          "p99": 867.66,
+          "min": 504.32,
+          "max": 867.66,
+          "avg": 717.83
+        },
+        "pauseMs": {
+          "median": 1492.3,
+          "p95": 2159.65,
+          "p99": 2159.65,
+          "min": 897.62,
+          "max": 2159.65,
+          "avg": 1516.52
+        },
+        "resumeMs": {
+          "median": 1267.97,
+          "p95": 2103.85,
+          "p99": 2103.85,
+          "min": 1018.01,
+          "max": 2103.85,
+          "avg": 1463.28
+        },
+        "populateMs": {
+          "median": 1414.04,
+          "p95": 1439.24,
+          "p99": 1439.24,
+          "min": 1392.14,
+          "max": 1439.24,
+          "avg": 1415.14
+        },
+        "verifyMs": {
+          "median": 465.28,
+          "p95": 469.1,
+          "p99": 469.1,
+          "min": 433.49,
+          "max": 469.1,
+          "avg": 455.96
+        },
+        "destroyMs": {
+          "median": 647.67,
+          "p95": 1020.68,
+          "p99": 1020.68,
+          "min": 642.59,
+          "max": 1020.68,
+          "avg": 770.31
+        },
+        "totalMs": {
+          "median": 5819.3,
+          "p95": 8024.66,
+          "p99": 8024.66,
+          "min": 5173.96,
+          "max": 8024.66
+        }
+      },
+      "wallClockMs": 19017.91,
+      "replicateMs": [
+        5819.3,
+        5173.96,
+        8024.66
+      ],
+      "compositeScore": 84.03774067252685,
+      "successRate": 1,
+      "n": 3,
+      "scoreBeforeReliability": 84.03774067252685,
+      "tier": "pass",
+      "pauseSupported": true,
+      "pauseModel": "native",
+      "sameBox": true,
+      "meta": {
+        "createMs": 867.6592629999996,
+        "populateMs": 1439.2437819999996,
+        "pauseMs": 2159.6547069999997,
+        "pauseModel": "native",
+        "pauseVia": "shared.pause",
+        "pausedStatus": "stopped",
+        "resumeMs": 2103.8516600000003,
+        "sameBox": true,
+        "prePauseSandboxId": "redacted-id",
+        "postResumeSandboxId": "redacted-id",
+        "verifyMs": 433.49470999999903,
+        "verifyPassed": true,
+        "destroyMs": 1020.680508999998,
+        "wallClockMs": 8024.656036999999,
+        "provider": "phron",
+        "pauseWaitMs": 0,
+        "pauseSupported": true,
+        "pauseError": null,
+        "replicateMs": [
+          8024.656036999999
+        ]
+      }
+    }
+  ]
+}

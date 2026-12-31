@@ -1,0 +1,120 @@
+{
+  "version": "1.0",
+  "timestamp": "2026-12-31T05:12:35.072Z",
+  "environment": {
+    "node": "v26.15.0",
+    "platform": "linux",
+    "arch": "arm64"
+  },
+  "config": {
+    "mode": "cpu-burst",
+    "ceiling": 8,
+    "unit": "x",
+    "timeoutMs": 300000
+  },
+  "results": [
+    {
+      "provider": "phron",
+      "suite": "cpu-burst",
+      "mode": "cpu-burst",
+      "iterations": [
+        {
+          "ok": true,
+          "suite": "cpu-burst",
+          "metric": {
+            "value": 2.827037773359841,
+            "unit": "x",
+            "higherIsBetter": true
+          },
+          "meta": {
+            "provisionedCpu": 1,
+            "provisionedMemoryMb": 4000,
+            "numWorkers": 4,
+            "burstDetected": true,
+            "peakRssMb": 0,
+            "oomKilled": false,
+            "baselineMs": 54,
+            "burstMs": 3018,
+            "baselineOpsPerSec": 18.52,
+            "burstOpsPerSec": 52.35,
+            "effectiveCores": 2.827037773359841,
+            "burstHeadroom": 2.827037773359841,
+            "resourceProfile": "1 vCPU / 2 GiB",
+            "resourceStatus": "provider-default",
+            "resourceNote": "No benchmark-level CPU/memory override; provider defaults are used.",
+            "createMs": 1214.3818339999998,
+            "destroyMs": 902.4800089999999,
+            "taskStatus": "success"
+          }
+        },
+        {
+          "ok": true,
+          "suite": "cpu-burst",
+          "metric": {
+            "value": 3.5435847208618996,
+            "unit": "x",
+            "higherIsBetter": true
+          },
+          "meta": {
+            "provisionedCpu": 1,
+            "provisionedMemoryMb": 4000,
+            "numWorkers": 4,
+            "burstDetected": true,
+            "peakRssMb": 0,
+            "oomKilled": false,
+            "baselineMs": 67,
+            "burstMs": 3063,
+            "baselineOpsPerSec": 14.93,
+            "burstOpsPerSec": 52.89,
+            "effectiveCores": 3.5435847208618996,
+            "burstHeadroom": 3.5435847208618996,
+            "resourceProfile": "1 vCPU / 2 GiB",
+            "resourceStatus": "provider-default",
+            "resourceNote": "No benchmark-level CPU/memory override; provider defaults are used.",
+            "createMs": 1231.8468050000001,
+            "destroyMs": 810.5046940000011,
+            "taskStatus": "success"
+          }
+        }
+      ],
+      "summary": {
+        "burstHeadroom": {
+          "median": 3.19,
+          "p95": 3.54,
+          "p99": 3.54,
+          "min": 2.83,
+          "max": 3.54
+        }
+      },
+      "wallClockMs": 11632.13,
+      "replicateMs": [
+        5832.75,
+        5799.38
+      ],
+      "compositeScore": 69.47009940975458,
+      "successRate": 1,
+      "n": 2,
+      "scoreBeforeReliability": 69.47009940975458,
+      "meta": {
+        "provisionedCpu": 1,
+        "provisionedMemoryMb": 4000,
+        "numWorkers": 4,
+        "burstDetected": true,
+        "peakRssMb": 0,
+        "oomKilled": false,
+        "baselineMs": 67,
+        "burstMs": 3063,
+        "baselineOpsPerSec": 14.93,
+        "burstOpsPerSec": 52.89,
+        "effectiveCores": 3.5435847208618996,
+        "burstHeadroom": 3.5435847208618996,
+        "resourceProfile": "1 vCPU / 2 GiB",
+        "resourceStatus": "provider-default",
+        "resourceNote": "No benchmark-level CPU/memory override; provider defaults are used.",
+        "createMs": 1231.8468050000001,
+        "destroyMs": 810.5046940000011,
+        "taskStatus": "success"
+      }
+    }
+  ]
+}

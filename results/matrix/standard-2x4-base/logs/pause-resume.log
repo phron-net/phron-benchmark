@@ -1,0 +1,18 @@
+◇ injected env (0) from .env
+(node:2337973) [DEP0040] DeprecationWarning: The `punycode` module is deprecated. Please use a userland alternative instead.
+(Use `node --trace-deprecation ...` to show where the warning was created)
+Sandbox Pause Resume (self-contained)
+Date: 2026-12-31T05:18:11.008Z
+Dry run: no platform ingest or reporting.
+
+Knobs: iterations=3, concurrency=1, staggerDelayMs=0, groupBy=round
+
+Interleaving 1 participant(s), 3 round(s) each.
+
+  [phron] Task 1/3: success {"createMs":781.5212059999999,"populateMs":1414.0425140000002,"pauseMs":1492.2981870000003,"pauseModel":"native","pauseVia":"shared.pause","pausedStatus":"stopped","resumeMs":1018.0118659999998,"sameBox":true,"prePauseSandboxId":"redacted-id","postResumeSandboxId":"redacted-id","verifyMs":465.27857199999926,"verifyPassed":true,"destroyMs":647.6672250000001,"wallClockMs":5819.296393,"provider":"phron","pauseWaitMs":0,"pauseSupported":true,"pauseError":null,"replicateMs":[5819.296393]}
+  [phron] Task 2/3: success {"createMs":504.322267999999,"populateMs":1392.1448359999995,"pauseMs":897.6181280000001,"pauseModel":"native","pauseVia":"shared.pause","pausedStatus":"stopped","resumeMs":1267.9731339999998,"sameBox":true,"prePauseSandboxId":"redacted-id","postResumeSandboxId":"redacted-id","verifyMs":469.1047639999997,"verifyPassed":true,"destroyMs":642.5899920000011,"wallClockMs":5173.955102000001,"provider":"phron","pauseWaitMs":0,"pauseSupported":true,"pauseError":null,"replicateMs":[5173.955102000001]}
+  [phron] Task 3/3: success {"createMs":867.6592629999996,"populateMs":1439.2437819999996,"pauseMs":2159.6547069999997,"pauseModel":"native","pauseVia":"shared.pause","pausedStatus":"stopped","resumeMs":2103.8516600000003,"sameBox":true,"prePauseSandboxId":"redacted-id","postResumeSandboxId":"redacted-id","verifyMs":433.49470999999903,"verifyPassed":true,"destroyMs":1020.680508999998,"wallClockMs":8024.656036999999,"provider":"phron","pauseWaitMs":0,"pauseSupported":true,"pauseError":null,"replicateMs":[8024.656036999999]}
+  phron: done.
+All done. No platform run created.
+Results written to <local>
+Copied latest: <local>

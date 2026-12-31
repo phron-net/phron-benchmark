@@ -1,0 +1,136 @@
+
+== Environment fingerprint ==
+.... virtualization: container-other
+.... PID 1: systemd   shell: /bin/bash   user: user (1000)
+.... systemd is PID 1 — dockerd cgroupdriver=systemd path available
+.... cpus: 2 (allowed)
+.... cgroup cpu.max: max/100000
+.... cpu: AMD Ryzen 9 7950X3D 16-Core Processor
+.... no vmx/svm cpu flag — nested virtualization not exposed to this guest
+.... memory: 3.9G total, 3.8G available
+.... cgroup memory.max: max
+.... root fs: 20G total, 20G avail
+.... arch: x86_64, kernel 6.18.62
+
+== Kernel ==
+PASS kernel version looks modern
+WARN no /lib/modules/6.18.62 — kernel modules CANNOT be loaded here (typical for microVMs/containers); every needed feature must be builtin
+
+== Namespaces ==
+PASS namespace: mnt
+PASS namespace: pid
+PASS namespace: net
+PASS namespace: uts
+PASS namespace: ipc
+PASS namespace: cgroup
+PASS namespace: user
+PASS create user ns
+PASS create mnt ns (via user ns)
+PASS create uts ns (via user ns)
+PASS create ipc ns (via user ns)
+PASS create net ns (via user ns)
+PASS create pid ns (via user ns)
+.... /proc/sys/user/max_user_namespaces = 15980
+
+== cgroups ==
+PASS cgroup v2 (unified) mounted at /sys/fs/cgroup
+.... available controllers: cpuset cpu io memory hugetlb pids rdma
+PASS controller: cpu
+PASS controller: memory
+PASS controller: io
+PASS controller: pids
+PASS controller: cpuset
+.... root subtree_control: cpuset cpu io memory pids
+WARN /sys/fs/cgroup not writable (need a delegated slice for rootless; fully-ro breaks dockerd)
+
+== Devices ==
+.... no /dev/kvm (and no virt cpu flag) — nested virtualization unavailable
+WARN /dev/fuse missing or inaccessible — FUSE filesystems (fuse-overlayfs, s3fs, blobfuse…) won't work
+PASS found: fusermount3
+WARN fuse-overlayfs mount failed
+.... /dev/net/tun absent or unreadable
+.... no /dev/loop-control — loop mounts unavailable
+WARN mknod failed — device cgroup blocks it or no CAP_MKNOD (rootfs building inside containers needs it)
+.... /dev/shm size: 2.0G
+
+== Storage (overlayfs) ==
+PASS overlayfs supported by kernel
+WARN overlay mount failed — kernel may lack overlay-in-userns (needs >=5.11 for unprivileged)
+.... backing fs for /var/lib/docker: overlayfs
+WARN backing fs 'overlayfs' is problematic for docker's graph driver
+PASS tmpfs mount works
+
+== Network primitives ==
+PASS veth pair creatable
+PASS bridge creatable
+
+== netfilter / NAT ==
+.... using iptables (iptables v1.8.11 (nf_tables))
+PASS create NAT chain
+PASS MASQUERADE rule (container egress NAT)
+PASS DNAT rule (-p port publishing)
+PASS DNS redirect rule (embedded resolver 127.0.0.11)
+PASS conntrack match
+PASS filter table + FORWARD chain
+PASS br_netfilter sysctls present (bridge-nf-call-iptables=1)
+.... nf_conntrack not listed in /proc/modules (may be builtin)
+
+== sysctls ==
+PASS net.ipv4.ip_forward=1
+PASS ip_forward writable inside a netns (dockerd sets it itself)
+.... ip_unprivileged_port_start=0
+.... IPv6 configured
+
+== Privileges ==
+WARN not root — dockerd needs root OR a working rootless setup (userns + newuidmap + slirp4netns + fuse-overlayfs)
+WARN capability: CAP_SYS_ADMIN missing
+WARN capability: CAP_NET_ADMIN missing
+WARN capability: CAP_SYS_RESOURCE missing
+WARN capability: CAP_MKNOD missing
+WARN capability: CAP_NET_RAW missing
+WARN capability: CAP_SETUID missing
+WARN capability: CAP_SETGID missing
+WARN capability: CAP_DAC_OVERRIDE missing
+WARN capability: CAP_SYS_PTRACE missing
+WARN capability: CAP_CHOWN missing
+WARN capability: CAP_SYS_MODULE missing
+WARN rootless dep: newuidmap missing
+WARN rootless dep: newgidmap missing
+WARN rootless dep: slirp4netns missing
+PASS rootless dep: fuse-overlayfs
+PASS /etc/subuid entry
+
+== Syscall / LSM surface ==
+.... io_uring_disabled=0 (0=enabled,1=unpriv-only,2=disabled)
+.... unprivileged_bpf_disabled=0
+PASS clone3 syscall present (errno 22 on null args)
+
+== Mounts & limits ==
+WARN read-only: /
+.... writable: /tmp
+WARN read-only: /var
+WARN read-only: /var/lib
+.... writable: /home/user
+.... writable: /dev/shm
+.... /etc/resolv.conf not writable
+.... ulimit -n (nofile): 1024, ulimit -u (nproc): 15980
+
+== Outbound reachability ==
+PASS DNS resolves (registry-1.docker.io)
+PASS outbound HTTPS works (docker hub reachable, got 401)
+.... cannot bind :80 (normal when unprivileged_port_start=1024)
+
+== Runtime binaries ==
+PASS found: dockerd (Docker version 29.10.2, build d47b472)
+PASS found: docker (Docker version 29.10.2, build 57d3ebd)
+PASS found: containerd (containerd github.com/containerd/containerd/v2 v2.4.4 575b6ec1f834632945ce544c157809932e75af95)
+PASS found: containerd-shim-runc-v2 (containerd-shim-runc-v2:)
+PASS found: runc (runc version 1.5.3)
+PASS docker daemon reachable
+.... daemon: fuse-overlayfs/systemd 29.10.2
+PASS functional: docker run works
+
+== Summary == 46 pass, 25 warn, 0 fail
+dockerd should work; WARNs are degraded paths (rootless bits, optional modules, nesting caveats)
+
+grep: /proc/modules: No such file or directory
